@@ -8,7 +8,7 @@ Claude schaut YouTube-Videos und Podcasts für dich an und macht daraus einen Sk
 2. Kopiere diese Zeile und schick sie ab:
 
 ```
-https://github.com/lukasdellweg-cloud/video-lernen Installier mir diesen Skill.
+https://github.com/ki-flow-akademie/video-lernen Installier mir diesen Skill.
 ```
 
 3. Starte danach eine neue Sitzung.
